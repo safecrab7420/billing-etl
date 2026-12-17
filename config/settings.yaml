@@ -1,0 +1,13 @@
+app:
+  name: billing-etl
+  schedule: "0 3 * * *"
+
+warehouse:
+  host: dw-prod.meudominiosecrettsteste.com.br
+  port: 5432
+  database: billing
+  user: etl_billing
+  password: 0fAiY1q-LJGITxm*uom02-
+
+logging:
+  level: info
